@@ -1,0 +1,25 @@
+/* Dewdrop Acres — page shell. The canvas keeps its 16:9 frame and
+   scales to the window; the game itself is drawn entirely on it. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #20241f;
+  height: 100%;
+}
+#wrap {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#game {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  display: block;
+  cursor: none;
+  background: #efe7d2;
+}
+#err {
+  display: none;
+}
